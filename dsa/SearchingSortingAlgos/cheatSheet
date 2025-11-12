@@ -1,0 +1,12 @@
+#binarySearch is the most quick
+
+🧩 Mnemonic to Remember Sorting Order
+
+👉 “Bubble Selects Insertion, Merges Quickly”
+	•	Bubble — compare adjacent
+	•	Selection — select min each time
+	•	Insertion — insert in correct spot
+	•	Merge — divide and combine
+	•	Quick — pivot and partition
+
+    

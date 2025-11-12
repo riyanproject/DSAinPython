@@ -1,0 +1,1 @@
+#Dynamic Programming = Breaking a problem into smaller overlapping subproblems and using results of those subproblems to build the final answer.
